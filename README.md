@@ -1,6 +1,4 @@
-```         
 [![DOI](https://sandbox.zenodo.org/badge/1384068864.svg)](https://handle.test.datacite.org/10.5072/zenodo.637475)
-```
 
 # GA5 answers - Abhijith Anil
 
